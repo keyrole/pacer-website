@@ -20,8 +20,7 @@ Pacer 是一个企业 AI Agent 一站式解决方案提供商的官方网站。�
 ## 目录结构
 
 ```
-├── public/
-│   └── logo.png            # Pacer 品牌 Logo (跑马拉松的兔子)
+├── public/                 # 静态资源
 ├── scripts/                # 构建与启动脚本
 ├── src/
 │   ├── app/
