@@ -528,11 +528,11 @@ result = <span className="text-purple-400">await</span> agent.solve(your_busines
               
               <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
                 <a
-                  href="mailto:andyyi0624@163.com"
+                  href="mailto:pacer.sh@outlook.com"
                   className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-cyan-500 to-purple-500 text-black font-bold rounded-lg hover:shadow-[0_0_30px_rgba(0,245,255,0.5)] transition-all duration-300 cyber-btn"
                 >
                   <Mail className="w-5 h-5" />
-                  andyyi0624@163.com
+                  pacer.sh@outlook.com
                 </a>
                 <div className="flex items-center gap-2 text-gray-400">
                   <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
@@ -564,7 +564,7 @@ result = <span className="text-purple-400">await</span> agent.solve(your_busines
             
             <div className="flex items-center gap-6">
               <a 
-                href="mailto:andyyi0624@163.com"
+                href="mailto:pacer.sh@outlook.com"
                 className="text-gray-400 hover:text-cyan-400 transition-colors"
               >
                 <Mail className="w-5 h-5" />
