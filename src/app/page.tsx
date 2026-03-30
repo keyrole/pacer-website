@@ -220,8 +220,8 @@ export default function Home() {
             <div className="flex items-center gap-3">
               <div className="relative group">
                 <div className="absolute inset-0 bg-gradient-to-br from-cyan-500 to-purple-500 rounded-xl blur-md opacity-50 group-hover:opacity-80 transition-opacity duration-300" />
-                <div className="relative w-10 h-10 bg-gradient-to-br from-cyan-500/90 to-purple-500/90 rounded-xl p-1.5 shadow-lg shadow-cyan-500/20 overflow-hidden">
-                  <img src="/logo.png" alt="Pacer Logo" className="w-full h-full object-cover rounded-lg mix-blend-lighten" />
+                <div className="relative w-10 h-10 bg-gradient-to-br from-cyan-500/90 to-purple-500/90 rounded-xl p-1 shadow-lg shadow-cyan-500/20 overflow-hidden flex items-center justify-center">
+                  <img src="/logo.png" alt="Pacer Logo" className="w-full h-full object-contain" />
                 </div>
               </div>
               <span className="text-xl font-bold gradient-text">Pacer</span>
@@ -551,8 +551,8 @@ result = <span className="text-purple-400">await</span> agent.solve(your_busines
             <div className="flex items-center gap-3">
               <div className="relative group">
                 <div className="absolute inset-0 bg-gradient-to-br from-cyan-500 to-purple-500 rounded-lg blur-sm opacity-40 group-hover:opacity-70 transition-opacity duration-300" />
-                <div className="relative w-8 h-8 bg-gradient-to-br from-cyan-500/90 to-purple-500/90 rounded-lg p-1 shadow-md shadow-cyan-500/20 overflow-hidden">
-                  <img src="/logo.png" alt="Pacer Logo" className="w-full h-full object-cover rounded-md mix-blend-lighten" />
+                <div className="relative w-8 h-8 bg-gradient-to-br from-cyan-500/90 to-purple-500/90 rounded-lg p-1 shadow-md shadow-cyan-500/20 overflow-hidden flex items-center justify-center">
+                  <img src="/logo.png" alt="Pacer Logo" className="w-full h-full object-contain" />
                 </div>
               </div>
               <span className="text-lg font-bold gradient-text">Pacer</span>
