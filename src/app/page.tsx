@@ -218,7 +218,12 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-3">
-              <img src="/logo.png" alt="Pacer Logo" className="h-10 w-10 rounded-lg" />
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-cyan-500 to-purple-500 rounded-xl blur-md opacity-50 group-hover:opacity-80 transition-opacity duration-300" />
+                <div className="relative w-10 h-10 bg-gradient-to-br from-cyan-500/90 to-purple-500/90 rounded-xl p-1.5 shadow-lg shadow-cyan-500/20">
+                  <img src="/logo.png" alt="Pacer Logo" className="w-full h-full object-cover rounded-lg" />
+                </div>
+              </div>
               <span className="text-xl font-bold gradient-text">Pacer</span>
             </div>
             
@@ -544,7 +549,12 @@ result = <span className="text-purple-400">await</span> agent.solve(your_busines
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="flex items-center gap-3">
-              <img src="/logo.png" alt="Pacer Logo" className="h-8 w-8 rounded-lg" />
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-cyan-500 to-purple-500 rounded-lg blur-sm opacity-40 group-hover:opacity-70 transition-opacity duration-300" />
+                <div className="relative w-8 h-8 bg-gradient-to-br from-cyan-500/90 to-purple-500/90 rounded-lg p-1 shadow-md shadow-cyan-500/20">
+                  <img src="/logo.png" alt="Pacer Logo" className="w-full h-full object-cover rounded-md" />
+                </div>
+              </div>
               <span className="text-lg font-bold gradient-text">Pacer</span>
             </div>
             
