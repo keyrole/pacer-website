@@ -4,52 +4,36 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: {
-    default: '新应用 | 扣子编程',
-    template: '%s | 扣子编程',
+    default: 'Pacer | 企业 Agent 一站式解决方案',
+    template: '%s | Pacer',
   },
   description:
-    '扣子编程是一款一站式云端 Vibe Coding 开发平台。通过对话轻松构建智能体、工作流和网站，实现从创意到上线的无缝衔接。',
+    'Pacer 是专业的企业 AI 智能体解决方案提供商，致力于帮助企业快速实现 AI 转型，打造专属智能体生态。',
   keywords: [
-    '扣子编程',
-    'Coze Code',
-    'Vibe Coding',
-    'AI 编程',
-    '智能体搭建',
-    '工作流搭建',
-    '网站搭建',
-    '网站部署',
-    '全栈开发',
-    'AI 工程师',
+    'Pacer',
+    'AI Agent',
+    '企业智能体',
+    'AI 解决方案',
+    '智能客服',
+    '知识库',
+    '流程自动化',
+    '企业 AI',
+    '数字化转型',
   ],
-  authors: [{ name: 'Coze Code Team', url: 'https://code.coze.cn' }],
-  generator: 'Coze Code',
-  // icons: {
-  //   icon: '',
-  // },
+  authors: [{ name: 'Pacer Team', url: 'https://pacer.ai' }],
+  generator: 'Pacer',
+  icons: {
+    icon: '/logo.png',
+  },
   openGraph: {
-    title: '扣子编程 | 你的 AI 工程师已就位',
+    title: 'Pacer | 企业 Agent 一站式解决方案',
     description:
-      '我正在使用扣子编程 Vibe Coding，让创意瞬间上线。告别拖拽，拥抱心流。',
-    url: 'https://code.coze.cn',
-    siteName: '扣子编程',
+      '以速度定义未来，用智能领跑时代。Pacer 助力企业 AI 转型。',
+    url: 'https://pacer.ai',
+    siteName: 'Pacer',
     locale: 'zh_CN',
     type: 'website',
-    // images: [
-    //   {
-    //     url: '',
-    //     width: 1200,
-    //     height: 630,
-    //     alt: '扣子编程 - 你的 AI 工程师',
-    //   },
-    // ],
   },
-  // twitter: {
-  //   card: 'summary_large_image',
-  //   title: 'Coze Code | Your AI Engineer is Here',
-  //   description:
-  //     'Build and deploy full-stack applications through AI conversation. No env setup, just flow.',
-  //   // images: [''],
-  // },
   robots: {
     index: true,
     follow: true,
@@ -64,7 +48,7 @@ export default function RootLayout({
   const isDev = process.env.COZE_PROJECT_ENV === 'DEV';
 
   return (
-    <html lang="en">
+    <html lang="zh-CN" className="dark">
       <body className={`antialiased`}>
         {isDev && <Inspector />}
         {children}
