@@ -22,6 +22,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Pacer Team', url: 'https://pacer.ai' }],
   generator: 'Pacer',
+  icons: {
+    icon: '/logo.png',
+  },
   openGraph: {
     title: 'Pacer | 企业 Agent 一站式解决方案',
     description:
